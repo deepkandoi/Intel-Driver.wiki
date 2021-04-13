@@ -1,9 +1,8 @@
-Welcome to the Intel-Driver
+Welcome to the Intel-Motherboard-Driver
 Download Telegram 
 go to link ->>> https://t.me/inteldriver
 
-All Intel Motherboard Driver  
+Intel Motherboard Driver  
 * No Ads
 * Direct Download
-* free for everyone
-Windows vista/7/8/8.1/10
+* support Os > (Windows vista/7/8/8.1/10)
